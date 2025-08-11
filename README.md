@@ -1,6 +1,6 @@
 # 🎮 Breakout Game
 
-A classic **Breakout** arcade game built with Python and Tkinter (or Pygame, if you used that).  
+A classic **Breakout** arcade game built with Python and Pygame.  
 The goal is to break all the bricks using a bouncing ball without letting it fall below the paddle.
 
 ---
